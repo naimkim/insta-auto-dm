@@ -1,0 +1,11 @@
+{
+  "name": "insta-auto-dm",
+  "version": "1.0.0",
+  "description": "Instagram comment keyword to DM auto-reply (official Instagram API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test-comment": "node test-webhook.js"
+  },
+  "engines": { "node": ">=18" }
+}
