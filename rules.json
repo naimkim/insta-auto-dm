@@ -1,0 +1,22 @@
+{
+  "_설명": "keywords 중 하나가 댓글에 들어 있으면 dm 을 보냅니다. {username} 은 댓글 단 사람 아이디로 바뀝니다. media_ids 를 비우면 모든 게시물에 적용됩니다. public_reply 는 댓글에 남길 공개 답글(여러 개면 랜덤), 필요 없으면 지우세요.",
+  "rules": [
+    {
+      "name": "정보 요청",
+      "enabled": true,
+      "keywords": ["정보", "링크", "info"],
+      "match": "contains",
+      "media_ids": [],
+      "dm": "안녕하세요 @{username}님! 댓글 감사해요 🙌\n요청하신 정보 링크입니다: https://example.com",
+      "public_reply": ["DM 보내드렸어요! 📩", "@{username} DM 확인해주세요!"]
+    },
+    {
+      "name": "가격 문의",
+      "enabled": true,
+      "keywords": ["가격", "얼마"],
+      "match": "contains",
+      "media_ids": [],
+      "dm": "@{username}님, 가격 안내 드려요. 자세한 내용은 https://example.com/price 에서 보실 수 있어요."
+    }
+  ]
+}
